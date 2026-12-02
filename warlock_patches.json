@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 19:15",
+  "last_updated": "2026-12-02 16:06",
   "guide_status": "Synced with Blizzard WoW News",
   "total_updates": 2,
   "source_errors": [],
@@ -12,11 +12,15 @@
   ],
   "articles": [
     {
-      "title": "WoW: Forever Hotfixes - November 25, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-november-25-2026",
-      "date": "2026-11-25",
-      "summary": "21 official Warlock changes from Blizzard WoW News.",
+      "title": "WoW: Forever Hotfixes - December 1, 2026",
+      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
+      "date": "2026-12-01",
+      "summary": "25 official Warlock changes from Blizzard WoW News.",
       "warlock_changes": [
+        "Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.",
+        "Affliction: Fixed a bug where Wrack was being pushed to player's action bars whenever they learned it or changed specializations.",
+        "Demonology: Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent.",
+        "Destruction: Fixed an issue where Bane of Havoc would fail to continue functioning under certain conditions such as changing your Bane of Havoc target while the original target was not dead, or the original target despawned with Bane of Havoc active.",
         "Fixed an issue where pets had 0% critical strike chance on melee basic attacks.",
         "Fixed an issue where Succubus and Incubus had 5% higher critical strike chance than intended.",
         "Destruction: Fixed an issue where Intensity was not working on Incinerate.",
