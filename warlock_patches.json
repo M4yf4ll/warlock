@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 18:09",
+  "last_updated": "2026-12-04 09:41",
   "guide_status": "Synced with Blizzard WoW News",
   "total_updates": 2,
   "source_errors": [],
@@ -12,11 +12,12 @@
   ],
   "articles": [
     {
-      "title": "WoW: Forever Hotfixes - December 1, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-1-2026",
-      "date": "2026-12-01",
-      "summary": "25 official Warlock changes from Blizzard WoW News.",
+      "title": "WoW: Forever Hotfixes - December 3, 2026",
+      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-3-2026",
+      "date": "2026-12-03",
+      "summary": "26 official Warlock changes from Blizzard WoW News.",
       "warlock_changes": [
+        "Demonology: Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.",
         "Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.",
         "Affliction: Fixed a bug where Wrack was being pushed to player's action bars whenever they learned it or changed specializations.",
         "Demonology: Fixed an issue where players would lose their Demonic Sacrifice buff whenever they logged in and had a pet active from the Demonic Pact talent.",
