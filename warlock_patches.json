@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07 11:32",
+  "last_updated": "2026-12-08 01:59",
   "guide_status": "Synced with Blizzard WoW News",
   "total_updates": 2,
   "source_errors": [],
@@ -12,9 +12,9 @@
   ],
   "articles": [
     {
-      "title": "WoW: Forever Hotfixes - December 4, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-4-2026",
-      "date": "2026-12-04",
+      "title": "WoW: Forever Hotfixes - December 7, 2026",
+      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
+      "date": "2026-12-07",
       "summary": "26 official Warlock changes from Blizzard WoW News.",
       "warlock_changes": [
         "Demonology: Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.",
