@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 00:08",
+  "last_updated": "2026-12-09 11:21",
   "guide_status": "Synced with Blizzard WoW News",
   "total_updates": 2,
   "source_errors": [],
@@ -12,11 +12,17 @@
   ],
   "articles": [
     {
-      "title": "WoW: Forever Hotfixes - December 7, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-7-2026",
-      "date": "2026-12-07",
-      "summary": "26 official Warlock changes from Blizzard WoW News.",
+      "title": "WoW: Forever Hotfixes - December 8, 2026",
+      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-8-2026",
+      "date": "2026-12-08",
+      "summary": "32 official Warlock changes from Blizzard WoW News.",
       "warlock_changes": [
+        "Fixed a bug where some Warlocks could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don't have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
+        "Developers’ notes: The following spells have been updated to reflect the impact of the previously implemented increase in player stamina.",
+        "All Pet Base Health increased by 25%.",
+        "All Pet Health Scaling increased by 25%.",
+        "Pet auto attack damage reduced by 20%. This is a fix to a bug that caused pets to unintentionally receive an increase to the damage they dealt.",
+        "Health Funnel healing increased by 25%.",
         "Demonology: Fixed an issue where Demonic Aegis was causing Demon Skin and Demon Armor to fall off when entering and exiting instances.",
         "Fixed an issue where succubus and incubus were not getting the correct spell critical strike chance.",
         "Affliction: Fixed a bug where Wrack was being pushed to player's action bars whenever they learned it or changed specializations.",
