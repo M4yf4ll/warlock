@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 09:14",
+  "last_updated": "2026-12-12 03:22",
   "guide_status": "Synced with Blizzard WoW News",
   "total_updates": 2,
   "source_errors": [],
@@ -12,11 +12,12 @@
   ],
   "articles": [
     {
-      "title": "WoW: Forever Hotfixes - December 10, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-10-2026",
-      "date": "2026-12-10",
-      "summary": "32 official Warlock changes from Blizzard WoW News.",
+      "title": "WoW: Forever Hotfixes - December 11, 2026",
+      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-11-2026",
+      "date": "2026-12-11",
+      "summary": "33 official Warlock changes from Blizzard WoW News.",
       "warlock_changes": [
+        "Drain Life base points of Ranks 1-4 increased by 20% and Rank 5 by 9%. Rank 6 unchanged.",
         "Fixed a bug where some Warlocks could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don't have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
         "Developers’ notes: The following spells have been updated to reflect the impact of the previously implemented increase in player stamina.",
         "All Pet Base Health increased by 25%.",
