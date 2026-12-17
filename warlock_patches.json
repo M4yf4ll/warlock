@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-16 17:57",
+  "last_updated": "2026-12-17 00:03",
   "guide_status": "Synced with Blizzard WoW News",
-  "total_updates": 2,
+  "total_updates": 1,
   "source_errors": [],
   "community_guides": [
     {
@@ -50,18 +50,6 @@
         "Fixed an issue allowing Incinerate to be available to non-Destruction specializations.",
         "Voidwalker base health increased by about 40 at all levels.",
         "The Soul Siphon talent no longer incorrectly causes Wrack to increase its own damage."
-      ]
-    },
-    {
-      "title": "Hotfixes: November 24, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24307310/hotfixes-november-24-2026",
-      "date": "2026-11-24",
-      "summary": "4 official Warlock changes from Blizzard WoW News.",
-      "warlock_changes": [
-        "Affliction: Unstable Affliction damage increased by 20%. Does not affect PvP combat.",
-        "Destruction: Rain of Fire damage increased by 20%.",
-        "Affliction: Fixed an issue where the Cooldown Manager would sometimes not display Summon Darkglare correctly.",
-        "Fixed issues that caused some warlock summons and Diabolic Occuli to sometimes incorrectly target enemies outside of combat. This corrects summons from Affliction's Shadows of Nath'reza, Demonology's Dominion of Argus, as well as Diabolist summons."
       ]
     }
   ]
