@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 22:48",
+  "last_updated": "2026-12-18 02:18",
   "guide_status": "Synced with Blizzard WoW News",
   "total_updates": 1,
   "source_errors": [],
@@ -12,11 +12,12 @@
   ],
   "articles": [
     {
-      "title": "WoW: Forever Hotfixes - December 16, 2026",
-      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-16-2026",
-      "date": "2026-12-16",
-      "summary": "33 official Warlock changes from Blizzard WoW News.",
+      "title": "WoW: Forever Hotfixes - December 17, 2026",
+      "link": "https://news.blizzard.com/en-us/article/24315281/wow-forever-hotfixes-december-17-2026",
+      "date": "2026-12-17",
+      "summary": "34 official Warlock changes from Blizzard WoW News.",
       "warlock_changes": [
+        "Fixed an issue where Rain of Fire's channel was benefitting from Haste.",
         "Drain Life base points of Ranks 1-4 increased by 20% and Rank 5 by 9%. Rank 6 unchanged.",
         "Fixed a bug where some Warlocks could fail to correctly learn Apprentice riding when they obtained their level 40 mount. If your character is in a state where they don't have Apprentice riding and you have completed the affiliated quests, attempting to mount your class mount will grant Apprentice riding and fix-up your character.",
         "Developers’ notes: The following spells have been updated to reflect the impact of the previously implemented increase in player stamina.",
